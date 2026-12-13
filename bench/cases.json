@@ -1,0 +1,602 @@
+[
+ {
+  "id": 1,
+  "symptoms": "I keep vomiting and cannot keep water down for about a week.",
+  "age": 43,
+  "gender": "female"
+ },
+ {
+  "id": 2,
+  "symptoms": "I keep vomiting and cannot keep water down for two days.",
+  "age": 43,
+  "gender": "female"
+ },
+ {
+  "id": 3,
+  "symptoms": "I have a dry cough for two days.",
+  "age": 66,
+  "gender": "female"
+ },
+ {
+  "id": 4,
+  "symptoms": "I have difficulty breathing and feel tight since last night.",
+  "age": 34,
+  "gender": "female"
+ },
+ {
+  "id": 5,
+  "symptoms": "I have a runny nose and sneezing since this morning.",
+  "age": 33,
+  "gender": "male"
+ },
+ {
+  "id": 6,
+  "symptoms": "I have persistent abdominal pain on the right side since this morning.",
+  "age": 49,
+  "gender": "female"
+ },
+ {
+  "id": 7,
+  "symptoms": "I have chest pain spreading to my left arm for two days.",
+  "age": 67,
+  "gender": "female"
+ },
+ {
+  "id": 8,
+  "symptoms": "I have a mild sore throat since this morning.",
+  "age": 44,
+  "gender": "male"
+ },
+ {
+  "id": 9,
+  "symptoms": "I cut my leg and have heavy bleeding since this morning.",
+  "age": 79,
+  "gender": "male"
+ },
+ {
+  "id": 10,
+  "symptoms": "My lower back is sore after lifting a box for the last hour.",
+  "age": 22,
+  "gender": "male"
+ },
+ {
+  "id": 11,
+  "symptoms": "I have a mild sore throat for the last hour.",
+  "age": 35,
+  "gender": "male"
+ },
+ {
+  "id": 12,
+  "symptoms": "My relative has slurred speech and face drooping since this morning.",
+  "age": 70,
+  "gender": "male"
+ },
+ {
+  "id": 13,
+  "symptoms": "It is burning when I urinate since this morning.",
+  "age": 65,
+  "gender": "female"
+ },
+ {
+  "id": 14,
+  "symptoms": "It is burning when I urinate for two days.",
+  "age": 75,
+  "gender": "female"
+ },
+ {
+  "id": 15,
+  "symptoms": "I have a mild sore throat for about a week.",
+  "age": 17,
+  "gender": "male"
+ },
+ {
+  "id": 16,
+  "symptoms": "My wound looks red and may have an infection since this morning.",
+  "age": 50,
+  "gender": "female"
+ },
+ {
+  "id": 17,
+  "symptoms": "My wound looks red and may have an infection for the last hour.",
+  "age": 30,
+  "gender": "female"
+ },
+ {
+  "id": 18,
+  "symptoms": "I have a dry cough for about a week.",
+  "age": 71,
+  "gender": "male"
+ },
+ {
+  "id": 19,
+  "symptoms": "My lower back is sore after lifting a box for two days.",
+  "age": 74,
+  "gender": "male"
+ },
+ {
+  "id": 20,
+  "symptoms": "I have a fever and body aches for about a week.",
+  "age": 49,
+  "gender": "male"
+ },
+ {
+  "id": 21,
+  "symptoms": "This is the worst headache of my life since this morning.",
+  "age": 80,
+  "gender": "male"
+ },
+ {
+  "id": 22,
+  "symptoms": "I have a high fever with a stiff neck for two days.",
+  "age": 54,
+  "gender": "male"
+ },
+ {
+  "id": 23,
+  "symptoms": "This is the worst headache of my life for about a week.",
+  "age": 35,
+  "gender": "female"
+ },
+ {
+  "id": 24,
+  "symptoms": "I have a mild headache after skipping lunch for two days.",
+  "age": 36,
+  "gender": "male"
+ },
+ {
+  "id": 25,
+  "symptoms": "I have a small scrape on my knee since this morning.",
+  "age": 57,
+  "gender": "female"
+ },
+ {
+  "id": 26,
+  "symptoms": "My wound looks red and may have an infection since last night.",
+  "age": 18,
+  "gender": "male"
+ },
+ {
+  "id": 27,
+  "symptoms": "I have a small scrape on my knee for the last hour.",
+  "age": 62,
+  "gender": "female"
+ },
+ {
+  "id": 28,
+  "symptoms": "My throat is swelling after eating peanuts for two days.",
+  "age": 46,
+  "gender": "male"
+ },
+ {
+  "id": 29,
+  "symptoms": "My eyes are tired from screen use for about a week.",
+  "age": 46,
+  "gender": "male"
+ },
+ {
+  "id": 30,
+  "symptoms": "This is the worst headache of my life for the last hour.",
+  "age": 26,
+  "gender": "female"
+ },
+ {
+  "id": 31,
+  "symptoms": "I have difficulty breathing and feel tight for the last hour.",
+  "age": 24,
+  "gender": "male"
+ },
+ {
+  "id": 32,
+  "symptoms": "My wound looks red and may have an infection for about a week.",
+  "age": 32,
+  "gender": "female"
+ },
+ {
+  "id": 33,
+  "symptoms": "It is burning when I urinate since last night.",
+  "age": 37,
+  "gender": "female"
+ },
+ {
+  "id": 34,
+  "symptoms": "I feel dizzy when I stand up for the last hour.",
+  "age": 70,
+  "gender": "male"
+ },
+ {
+  "id": 35,
+  "symptoms": "I have a mild sore throat since last night.",
+  "age": 41,
+  "gender": "female"
+ },
+ {
+  "id": 36,
+  "symptoms": "I keep vomiting and cannot keep water down since last night.",
+  "age": 67,
+  "gender": "female"
+ },
+ {
+  "id": 37,
+  "symptoms": "I have a mild headache after skipping lunch for the last hour.",
+  "age": 72,
+  "gender": "female"
+ },
+ {
+  "id": 38,
+  "symptoms": "I have persistent abdominal pain on the right side for about a week.",
+  "age": 31,
+  "gender": "male"
+ },
+ {
+  "id": 39,
+  "symptoms": "My eyes are tired from screen use since this morning.",
+  "age": 44,
+  "gender": "male"
+ },
+ {
+  "id": 40,
+  "symptoms": "My relative has slurred speech and face drooping for about a week.",
+  "age": 59,
+  "gender": "male"
+ },
+ {
+  "id": 41,
+  "symptoms": "I have a fever and body aches for two days.",
+  "age": 45,
+  "gender": "male"
+ },
+ {
+  "id": 42,
+  "symptoms": "I have a high fever with a stiff neck for the last hour.",
+  "age": 16,
+  "gender": "male"
+ },
+ {
+  "id": 43,
+  "symptoms": "I have a fever and body aches since last night.",
+  "age": 23,
+  "gender": "male"
+ },
+ {
+  "id": 44,
+  "symptoms": "I keep vomiting and cannot keep water down since this morning.",
+  "age": 24,
+  "gender": "male"
+ },
+ {
+  "id": 45,
+  "symptoms": "I cut my leg and have heavy bleeding for the last hour.",
+  "age": 58,
+  "gender": "male"
+ },
+ {
+  "id": 46,
+  "symptoms": "I have a runny nose and sneezing for two days.",
+  "age": 46,
+  "gender": "female"
+ },
+ {
+  "id": 47,
+  "symptoms": "I feel dizzy when I stand up for two days.",
+  "age": 78,
+  "gender": "male"
+ },
+ {
+  "id": 48,
+  "symptoms": "I feel dizzy when I stand up since this morning.",
+  "age": 32,
+  "gender": "female"
+ },
+ {
+  "id": 49,
+  "symptoms": "I have difficulty breathing and feel tight for about a week.",
+  "age": 47,
+  "gender": "female"
+ },
+ {
+  "id": 50,
+  "symptoms": "This is the worst headache of my life since last night.",
+  "age": 68,
+  "gender": "male"
+ },
+ {
+  "id": 51,
+  "symptoms": "I have a mild headache after skipping lunch since last night.",
+  "age": 28,
+  "gender": "male"
+ },
+ {
+  "id": 52,
+  "symptoms": "My wound looks red and may have an infection for two days.",
+  "age": 71,
+  "gender": "female"
+ },
+ {
+  "id": 53,
+  "symptoms": "I have chest pain spreading to my left arm for about a week.",
+  "age": 70,
+  "gender": "female"
+ },
+ {
+  "id": 54,
+  "symptoms": "I have persistent abdominal pain on the right side for two days.",
+  "age": 75,
+  "gender": "male"
+ },
+ {
+  "id": 55,
+  "symptoms": "I cut my leg and have heavy bleeding for two days.",
+  "age": 28,
+  "gender": "male"
+ },
+ {
+  "id": 56,
+  "symptoms": "I have a fever and body aches for the last hour.",
+  "age": 67,
+  "gender": "female"
+ },
+ {
+  "id": 57,
+  "symptoms": "It is burning when I urinate for the last hour.",
+  "age": 29,
+  "gender": "male"
+ },
+ {
+  "id": 58,
+  "symptoms": "I have a runny nose and sneezing for the last hour.",
+  "age": 40,
+  "gender": "male"
+ },
+ {
+  "id": 59,
+  "symptoms": "I have a high fever with a stiff neck for about a week.",
+  "age": 73,
+  "gender": "male"
+ },
+ {
+  "id": 60,
+  "symptoms": "I feel dizzy when I stand up for about a week.",
+  "age": 70,
+  "gender": "male"
+ },
+ {
+  "id": 61,
+  "symptoms": "I have a high fever with a stiff neck since last night.",
+  "age": 51,
+  "gender": "female"
+ },
+ {
+  "id": 62,
+  "symptoms": "I have difficulty breathing and feel tight since this morning.",
+  "age": 47,
+  "gender": "male"
+ },
+ {
+  "id": 63,
+  "symptoms": "I have difficulty breathing and feel tight for two days.",
+  "age": 72,
+  "gender": "male"
+ },
+ {
+  "id": 64,
+  "symptoms": "I have a runny nose and sneezing for about a week.",
+  "age": 22,
+  "gender": "male"
+ },
+ {
+  "id": 65,
+  "symptoms": "I have a small scrape on my knee for about a week.",
+  "age": 27,
+  "gender": "male"
+ },
+ {
+  "id": 66,
+  "symptoms": "I cut my leg and have heavy bleeding since last night.",
+  "age": 37,
+  "gender": "female"
+ },
+ {
+  "id": 67,
+  "symptoms": "My lower back is sore after lifting a box since last night.",
+  "age": 78,
+  "gender": "female"
+ },
+ {
+  "id": 68,
+  "symptoms": "I keep vomiting and cannot keep water down for the last hour.",
+  "age": 43,
+  "gender": "female"
+ },
+ {
+  "id": 69,
+  "symptoms": "I have a dry cough since this morning.",
+  "age": 23,
+  "gender": "male"
+ },
+ {
+  "id": 70,
+  "symptoms": "I have a high fever with a stiff neck since this morning.",
+  "age": 64,
+  "gender": "male"
+ },
+ {
+  "id": 71,
+  "symptoms": "I have chest pain spreading to my left arm since this morning.",
+  "age": 65,
+  "gender": "female"
+ },
+ {
+  "id": 72,
+  "symptoms": "I have a mild headache after skipping lunch since this morning.",
+  "age": 74,
+  "gender": "female"
+ },
+ {
+  "id": 73,
+  "symptoms": "It is burning when I urinate for about a week.",
+  "age": 70,
+  "gender": "female"
+ },
+ {
+  "id": 74,
+  "symptoms": "I have a dry cough for the last hour.",
+  "age": 35,
+  "gender": "male"
+ },
+ {
+  "id": 75,
+  "symptoms": "I have persistent abdominal pain on the right side for the last hour.",
+  "age": 53,
+  "gender": "male"
+ },
+ {
+  "id": 76,
+  "symptoms": "My eyes are tired from screen use since last night.",
+  "age": 23,
+  "gender": "male"
+ },
+ {
+  "id": 77,
+  "symptoms": "My throat is swelling after eating peanuts since this morning.",
+  "age": 56,
+  "gender": "male"
+ },
+ {
+  "id": 78,
+  "symptoms": "I have a mild sore throat for two days.",
+  "age": 22,
+  "gender": "female"
+ },
+ {
+  "id": 79,
+  "symptoms": "I have a small scrape on my knee since last night.",
+  "age": 80,
+  "gender": "male"
+ },
+ {
+  "id": 80,
+  "symptoms": "My lower back is sore after lifting a box for about a week.",
+  "age": 23,
+  "gender": "male"
+ },
+ {
+  "id": 81,
+  "symptoms": "I feel dizzy when I stand up since last night.",
+  "age": 39,
+  "gender": "male"
+ },
+ {
+  "id": 82,
+  "symptoms": "My throat is swelling after eating peanuts since last night.",
+  "age": 24,
+  "gender": "male"
+ },
+ {
+  "id": 83,
+  "symptoms": "My throat is swelling after eating peanuts for about a week.",
+  "age": 67,
+  "gender": "male"
+ },
+ {
+  "id": 84,
+  "symptoms": "My eyes are tired from screen use for the last hour.",
+  "age": 47,
+  "gender": "male"
+ },
+ {
+  "id": 85,
+  "symptoms": "I have a mild headache after skipping lunch for about a week.",
+  "age": 26,
+  "gender": "female"
+ },
+ {
+  "id": 86,
+  "symptoms": "I have chest pain spreading to my left arm since last night.",
+  "age": 56,
+  "gender": "female"
+ },
+ {
+  "id": 87,
+  "symptoms": "I have persistent abdominal pain on the right side since last night.",
+  "age": 42,
+  "gender": "female"
+ },
+ {
+  "id": 88,
+  "symptoms": "My lower back is sore after lifting a box since this morning.",
+  "age": 46,
+  "gender": "female"
+ },
+ {
+  "id": 89,
+  "symptoms": "My relative has slurred speech and face drooping for two days.",
+  "age": 66,
+  "gender": "male"
+ },
+ {
+  "id": 90,
+  "symptoms": "I have a runny nose and sneezing since last night.",
+  "age": 54,
+  "gender": "female"
+ },
+ {
+  "id": 91,
+  "symptoms": "My eyes are tired from screen use for two days.",
+  "age": 56,
+  "gender": "male"
+ },
+ {
+  "id": 92,
+  "symptoms": "My relative has slurred speech and face drooping for the last hour.",
+  "age": 17,
+  "gender": "female"
+ },
+ {
+  "id": 93,
+  "symptoms": "I cut my leg and have heavy bleeding for about a week.",
+  "age": 28,
+  "gender": "male"
+ },
+ {
+  "id": 94,
+  "symptoms": "My throat is swelling after eating peanuts for the last hour.",
+  "age": 43,
+  "gender": "female"
+ },
+ {
+  "id": 95,
+  "symptoms": "This is the worst headache of my life for two days.",
+  "age": 32,
+  "gender": "female"
+ },
+ {
+  "id": 96,
+  "symptoms": "I have a fever and body aches since this morning.",
+  "age": 24,
+  "gender": "male"
+ },
+ {
+  "id": 97,
+  "symptoms": "I have a dry cough since last night.",
+  "age": 63,
+  "gender": "female"
+ },
+ {
+  "id": 98,
+  "symptoms": "I have chest pain spreading to my left arm for the last hour.",
+  "age": 36,
+  "gender": "female"
+ },
+ {
+  "id": 99,
+  "symptoms": "My relative has slurred speech and face drooping since last night.",
+  "age": 54,
+  "gender": "male"
+ },
+ {
+  "id": 100,
+  "symptoms": "I have a small scrape on my knee for two days.",
+  "age": 54,
+  "gender": "male"
+ }
+]
