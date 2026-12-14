@@ -3,11 +3,11 @@
 FROM python:3.12-slim AS build
 RUN python -m venv /venv
 COPY requirements.txt .
-RUN /venv/bin/pip install --no-cache-dir -r requirements.txt
+RUN --mount=type=cache,target=/root/.cache/pip /venv/bin/pip install --timeout 300 --retries 10 -r requirements.txt
 
 FROM build AS build-tools
 COPY requirements-tools.txt .
-RUN /venv/bin/pip install --no-cache-dir -r requirements-tools.txt
+RUN --mount=type=cache,target=/root/.cache/pip /venv/bin/pip install --timeout 300 --retries 10 -r requirements-tools.txt
 
 FROM python:3.12-slim AS base
 ENV PATH=/venv/bin:$PATH PYTHONPATH=/app/src:/app \

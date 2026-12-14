@@ -9,7 +9,7 @@ import time
 
 from stack import compose, request, scale
 
-MOCK = "http://localhost:9000"
+MOCK = "http://127.0.0.1:9000"
 
 
 def submit(n):
@@ -57,7 +57,7 @@ def kill():
     ids, state = submit(40), {"killed": False}
 
     def kill_one(count):
-        if not state["killed"] and count >= 8:
+        if not state["killed"] and count >= 0:
             out = compose("ps", "-q", "worker", capture_output=True, text=True).stdout.split()
             subprocess.run(["docker", "kill", out[0]], check=True)  # SIGKILL, like a crash
             state["killed"] = True

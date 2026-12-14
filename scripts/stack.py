@@ -7,7 +7,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-API = os.getenv("HOST_API_URL", "http://localhost:8080")
+API = os.getenv("HOST_API_URL", "http://127.0.0.1:8080")
 
 # So files written to ./results belong to you on Linux.
 if hasattr(os, "getuid"):
