@@ -1,27 +1,30 @@
-"""Check that each configured model really answers. Uses the settings in .env.
-
-  python -m bench.check_models          test the three configured models
-  python -m bench.check_models --list   list the model ids your key can see
-"""
+"""Check that models can do the real triage task. Pass model ids, or --list."""
+import asyncio
 import sys
+import time
 
 import httpx
 
 from triagegrid import settings
+from triagegrid.llm import LLMClient
+from triagegrid.pipeline import Pipeline
 
-base = settings.LLM_BASE_URL
-headers = {"Authorization": f"Bearer {settings.LLM_API_KEY}"}
+
+async def main():
+    for model in sys.argv[1:] or settings.MODELS:
+        pipeline = Pipeline(LLMClient(models=[model], timeouts=[settings.TIMEOUTS[0]]))
+        start = time.perf_counter()
+        try:
+            result = await pipeline.run("I have chest pain spreading to my left arm.")
+            print(f"{model} -> OK, {result['level']}, {time.perf_counter() - start:.1f} s")
+        except Exception as exc:
+            print(f"{model} -> FAILED: {exc}")
+
 
 if "--list" in sys.argv:
-    for model in httpx.get(f"{base}/models", headers=headers, timeout=30).json()["data"]:
-        print(model["id"])
-    sys.exit()
-
-for model in settings.MODELS:
-    try:
-        r = httpx.post(f"{base}/chat/completions", headers=headers, timeout=30,
-                       json={"model": model, "max_tokens": 5,
-                             "messages": [{"role": "user", "content": "Say OK"}]})
-        print(f"{model} -> {'OK' if r.status_code == 200 else f'HTTP {r.status_code}'}")
-    except httpx.HTTPError as exc:
-        print(f"{model} -> {type(exc).__name__}")
+    reply = httpx.get(f"{settings.LLM_BASE_URL}/models", timeout=30,
+                      headers={"Authorization": f"Bearer {settings.LLM_API_KEY}"})
+    for item in reply.json()["data"]:
+        print(item["id"])
+else:
+    asyncio.run(main())

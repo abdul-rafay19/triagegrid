@@ -1,0 +1,2 @@
+system,workers,concurrency,total,completed,runtime_s,throughput_rps,p50_s,p95_s
+sequential,1,1,30,30,141.34,0.212,96.06,139.12

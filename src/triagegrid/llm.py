@@ -50,7 +50,7 @@ class LLMClient:
                 if reply.status_code == 401:
                     raise LLMUnavailable("the API key was rejected")
                 reply.raise_for_status()
-                text = reply.json()["choices"][0]["message"]["content"]
+                text = reply.json()["choices"][0]["message"]["content"] or ""
                 return parse_answer(text), model
             except LLMUnavailable:
                 raise
