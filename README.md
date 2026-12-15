@@ -1,4 +1,4 @@
-# TriageGrid
+﻿# TriageGrid
 
 A distributed, fault-tolerant service for preliminary symptom triage, built for a
 Parallel and Distributed Computing course. It is **not** a diagnosis tool. Use
@@ -34,7 +34,7 @@ docker compose down                      # add -v to delete queued data
 ```bash
 python scripts/experiments.py            # baselines, 1/2/4/8 workers, graphs in results/
 ```
-The full matrix takes about an hour. Results append to `results/summary.csv`,
+The full matrix takes about 3 hours. Results append to `results/summary.csv`,
 so empty `results/` before a fresh set.
 
 Two baselines are measured: `sequential` (one at a time) and `async` (one process
