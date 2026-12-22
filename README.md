@@ -1,4 +1,4 @@
-﻿# TriageGrid
+﻿# TriageGrid: Distributed Medical Triage Service (MediMind Scale-Up)
 
 A distributed, fault-tolerant service for preliminary symptom triage, built for a
 Parallel and Distributed Computing course. It is **not** a diagnosis tool. Use
